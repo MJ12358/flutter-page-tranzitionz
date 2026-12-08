@@ -26,6 +26,9 @@ updates:
       semver-major-days: 30
       semver-minor-days: 14
       semver-patch-days: 7
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   # Dart packages (pub)
   - package-ecosystem: "pub"
     directories:
